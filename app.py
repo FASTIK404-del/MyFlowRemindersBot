@@ -37,6 +37,7 @@ log = logging.getLogger("flow-reminder")
 bot = Bot(BOT_TOKEN) if BOT_TOKEN else None
 dp = Dispatcher()
 api = FastAPI(title="FLOW REMINDER")
+app = api
 api.mount("/static", StaticFiles(directory="static"), name="static")
 
 
